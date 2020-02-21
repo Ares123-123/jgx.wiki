@@ -23,7 +23,7 @@ Java学习笔记1
 
 注释：代码第1行创建了一个Scanner类的对象，这个对象是用来输入的。后面的代码是从控制台的输入中取出一个值，赋值给对应的变量。
 
-2.使用java.io.BufferedReader和java.io.InputStreamReader：
+2. 使用java.io.BufferedReader和java.io.InputStreamReader：
 步骤：(1)使用java.io包。  import java.io.*;
 (2)构造 BufferedReader类对象，它附属于标准输入流System.in。   
   BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); 
@@ -70,10 +70,10 @@ Java中的输出语句有以下四种：
   System.out.write(2222);               //字节输出
   System.out.printf("%+8.3f\n", 3.14);  //按格式输出
  
-1.System.out.println(); 是最常用的输出语句，它会把括号里的内容转换成字符串输出到输出窗口（控制台），并且换行，当输出的是一个基本数据类型时，会自动转换成字符串，如果输出的是一个对象，会自动调用对象的toString()方法，将返回值输出到控制台
+1. System.out.println(); 是最常用的输出语句，它会把括号里的内容转换成字符串输出到输出窗口（控制台），并且换行，当输出的是一个基本数据类型时，会自动转换成字符串，如果输出的是一个对象，会自动调用对象的toString()方法，将返回值输出到控制台
 
-2.System.out.print(); 与第一个很相似，区别就是上一个输出后会换行，而这个命令输出后并不换行。
+2. System.out.print(); 与第一个很相似，区别就是上一个输出后会换行，而这个命令输出后并不换行。
 
-3.System.out.printf(); 这个方法延续了C语言的输出方式，通过格式化文本和参数列表输出。
+3. System.out.printf(); 这个方法延续了C语言的输出方式，通过格式化文本和参数列表输出。
 
 原文链接：https://blog.csdn.net/baidu_41666198/article/details/79942661
